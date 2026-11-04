@@ -22,7 +22,7 @@ export default function WorkExperience() {
     const content = (
       <div className="experience-container" id="workExperience">
         <div>
-          <h1 className="experience-heading">8+ Years of Professional Experience</h1>
+          <h1 className="experience-heading">10+ Years of Professional Experience</h1>
           <div className="experience-cards-div">
             {workExperiences.experience.map((card, i) => {
               return (

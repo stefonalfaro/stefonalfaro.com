@@ -24,7 +24,7 @@ const greeting = {
   title: "Senior Fullstack Developer",
   title2:".NET, Angular, EDI, Integration, Logistics Systems",
   subTitle: emoji(
-    "With over 8 years of specialized experience in logistics and supply chain technology, I architect and build mission-critical systems that power modern commerce. From developing comprehensive warehouse management platforms to implementing complex EDI integrations and government compliance systems, I bridge the gap between business requirements and technical solutions. My expertise spans the full technology stack from legacy system migrations and custom API integrations to cutting-edge AI platforms with a proven track record of delivering zero-downtime solutions for high-volume operations. Whether it's automating cross-border customs processes, building real-time inventory systems, or leading development teams on enterprise software, I bring both deep technical knowledge and real-world business understanding to every project."
+    "With over 10 years of specialized experience in logistics, supply chain, and property management technology, I architect and build mission-critical systems that power modern commerce. From developing comprehensive warehouse management platforms to implementing complex EDI integrations and government compliance systems, I bridge the gap between business requirements and technical solutions. In my current role as Development Team Lead for a property management company, I've built deep domain knowledge in trust accounting, tenant and vendor management, and the business operations behind running rental portfolios. My expertise spans the full technology stack from legacy system migrations and custom API integrations to cutting-edge AI platforms with a proven track record of delivering zero-downtime solutions for high-volume operations. Whether it's automating cross-border customs processes, building real-time inventory systems, or leading development teams on enterprise software, I bring both deep technical knowledge and real-world business understanding to every project."
   ),
   resumeLink:
     "https://tor55ty39q.ufs.sh/f/VzFFdXTN6h2HNjRk5bsoydxXDHLmYM0ghjs6i3IWUbP4lRJQ", // Set to empty to hide the button
@@ -162,6 +162,14 @@ const skillsSection = {
     {
       skillName: "Quickbooks",
       imgUrl: require("./assets/images/qb.png")
+    },
+    {
+      skillName: "Rentvine",
+      imgUrl: require("./assets/images/rentvine.png")
+    },
+    {
+      skillName: "AppFolio",
+      imgUrl: require("./assets/images/appfolio.png")
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -209,6 +217,17 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
+      role: "",
+      company: "Rentor",
+      companylogo: require("./assets/images/rentor.png"),
+      date: "2026 – Present",
+      desc: "",
+      descBullets: [
+        "Started as a solo developer and created the Engineering department.",
+        "Leading a fullstack team of two Junior Developers. Handling the job posting, skill tests, and interviews choosing two final candidiates to present to CEO."
+      ]
+    },
+    {
       role: "Backend Team Leader",
       company: "Pioneering Programmers",
       companylogo: require("./assets/images/pp.png"),
@@ -239,7 +258,7 @@ const workExperiences = {
       role: "Fullstack Developer",
       company: "GAPP Express Inc.",
       companylogo: require("./assets/images/gapp.jpg"),
-      date: "2016 – 2018, 2020 - 2022, 2025 - Present",
+      date: "2016 – 2018, 2020 - 2022, 2025 - 2026",
       descBullets: [
         "Reported directly to the President, managing IT and software development for a 40,000 sqft warehouse and overseeing all network and computer systems including Active Directory and Windows servers.",
         "Mentored junior developers and ensured adherence to business rules and domain-driven design principles.",
@@ -463,7 +482,7 @@ const podcastSection = {
 const contactInfo = {
   title: emoji("Hire Me"),
   subtitle:
-    "My rate for hourly work is $28.50usd or $40.00cad/hr. If you have specific projects such as wanting an eCommerce website, or implementing EDI X12 for a new trading partner I can give a project total.",
+    "My rate for ad-hoc hourly work is $50 USD/hr. If you have specific projects such as wanting an eCommerce website, or implementing EDI X12 for a new trading partner I can give a project total.",
   email_address: "stefonalfaro@gmail.com"
 };
 
