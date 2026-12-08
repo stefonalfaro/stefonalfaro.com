@@ -21,11 +21,81 @@ const illustration = {
 
 const greeting = {
   username: "Stefon Alfaro",
-  title: "Senior Fullstack Developer",
-  title2:".NET, Angular, EDI, Integration, Logistics Systems",
+  title: "Head of Engineering & Software Architect",
+  title2: ".NET, Angular, EDI, AI Agents, Integrations, Compliance Systems",
   subTitle: emoji(
-    "With over 10 years of specialized experience in logistics, supply chain, and property management technology, I architect and build mission-critical systems that power modern commerce. From developing comprehensive warehouse management platforms to implementing complex EDI integrations and government compliance systems, I bridge the gap between business requirements and technical solutions. In my current role as Development Team Lead for a property management company, I've built deep domain knowledge in trust accounting, tenant and vendor management, and the business operations behind running rental portfolios. My expertise spans the full technology stack from legacy system migrations and custom API integrations to cutting-edge AI platforms with a proven track record of delivering zero-downtime solutions for high-volume operations. Whether it's automating cross-border customs processes, building real-time inventory systems, or leading development teams on enterprise software, I bring both deep technical knowledge and real-world business understanding to every project."
+    "Over the last 10+ years I have built and run the software behind two operations-heavy industries: third-party logistics, and more recently property management. At my current company I started as the only developer, created the Engineering department, and now lead it while owning the compliance, integration, and build-versus-buy decisions the business depends on. I still write production code, but my job is to be accountable for the whole system: architecture, cost, and regulatory exposure."
   ),
+  // One column per industry on the homepage. `link` is optional and should
+  // only point at pages that already have real content.
+  verticals: [
+    {
+      title: "Logistics & Supply Chain",
+      tagline:
+        "Third-party logistics: warehousing, transportation, and cross-border freight",
+      highlight:
+        "IT and software for 3PL warehouses totalling 540,000\u00a0sq\u00a0ft",
+      points: [
+        {
+          title: "Warehouse Management System",
+          text: "Designed and built a custom WMS for a 3PL: mobile scanner workflows, virtual warehouses per client, SSRS reporting, and a client-facing API for automatic order creation.",
+          link: "/ERP/Warehouse-Management-Systems"
+        },
+        {
+          title: "X12 EDI",
+          text: "BizTalk Server as the EDI engine, acting as the VAN for clients: inbound 940s and 850s, outbound 945s and 856 Advance Ship Notices for trading partners such as Walmart and SPS Commerce."
+        },
+        {
+          title: "Carrier integrations",
+          text: "FedEx, UPS, Canada Post, GLS Canada, and Canpar: multi-carrier rate shopping, label generation, tracking, and shipping on client-owned accounts."
+        },
+        {
+          title: "eCommerce fulfillment",
+          text: "Shopify and WooCommerce integrations that create warehouse orders automatically, push tracking numbers back to the store, and keep inventory in sync."
+        },
+        {
+          title: "Customs automation",
+          text: "Automated cross-border customs processes (PARS/PAPS) for freight moving between Canada and the US."
+        },
+        {
+          title: "Warehouse IT operations",
+          text: "Ran IT for four warehouses coast to coast: Active Directory, Windows Server, firewalls, site-to-site VPNs, and the mobile scanner WiFi roaming fix no other contractor could solve."
+        }
+      ]
+    },
+    {
+      title: "Property Management",
+      tagline: "Engineering lead for a California property management\u00a0company",
+      highlight:
+        "About $7,100 USD per month of recurring vendor costs replaced with in-house systems",
+      points: [
+        {
+          title: "Trust accounting and DRE compliance",
+          text: "Technical owner of the trust accounting and California Department of Real Estate (DRE) compliance requirements, and the tenant and vendor processes behind the rental portfolios."
+        },
+        {
+          title: "Metro 2 credit reporting",
+          text: "Implemented Metro 2 credit reporting in-house, saving the company $6,000 USD per month."
+        },
+        {
+          title: "Rentvine and AppFolio",
+          text: "Custom integrations with both property management platforms: work orders, tenant and vendor records, bills, and documents."
+        },
+        {
+          title: "Inbound AI phone agents",
+          text: "AI agents answer inbound calls, verify the caller's number against the tenant records in AppFolio or Rentvine, and place the work order directly in the system."
+        },
+        {
+          title: "Custom VoIP phone system",
+          text: "Replaced Quo with an in-house VoIP phone system and iOS and Android apps, saving $600 USD per month."
+        },
+        {
+          title: "Shared team inbox",
+          text: "Replaced Hiver with a custom shared Gmail inbox, saving around $500 USD per month."
+        }
+      ]
+    }
+  ],
   resumeLink:
     "https://tor55ty39q.ufs.sh/f/VzFFdXTN6h2HNjRk5bsoydxXDHLmYM0ghjs6i3IWUbP4lRJQ", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true

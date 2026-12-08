@@ -1,13 +1,11 @@
 import React, {useContext} from "react";
 import {Fade} from "react-reveal";
-import emoji from "react-easy-emoji";
+import {Link} from "react-router-dom";
 import "./Greeting.scss";
-import landingPerson from "../../assets/lottie/landingPerson";
-import DisplayLottie from "../../components/displayLottie/DisplayLottie";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
 
-import {illustration, greeting} from "../../portfolio";
+import {greeting} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function Greeting() {
@@ -15,18 +13,26 @@ export default function Greeting() {
   if (!greeting.displayGreeting) {
     return null;
   }
+  const verticals = greeting.verticals || [];
   return (
     <Fade bottom duration={1000} distance="40px">
       <div className="greet-main" id="greeting">
         <div className="greeting-main">
           <div className="greeting-text-div">
             <div>
-              <h1 className={isDark ? "dark-mode greeting-text" : "greeting-text"}>
+              <h1
+                className={isDark ? "dark-mode greeting-text" : "greeting-text"}
+              >
                 {" "}
-                {greeting.title}
-                {" "}
+                {greeting.title}{" "}
               </h1>
-              <h2 className={isDark ? "dark-mode greeting-text-second" : "greeting-text-second"}>
+              <h2
+                className={
+                  isDark
+                    ? "dark-mode greeting-text-second"
+                    : "greeting-text-second"
+                }
+              >
                 {greeting.title2}
               </h2>
               <p
@@ -38,9 +44,48 @@ export default function Greeting() {
               >
                 {greeting.subTitle}
               </p>
+              {verticals.length > 0 && (
+                <div className="greeting-verticals">
+                  {verticals.map(vertical => (
+                    <section
+                      className={
+                        isDark ? "vertical-card dark-mode" : "vertical-card"
+                      }
+                      key={vertical.title}
+                    >
+                      <h3 className="vertical-title">{vertical.title}</h3>
+                      {vertical.tagline && (
+                        <p className="vertical-tagline">{vertical.tagline}</p>
+                      )}
+                      {vertical.highlight && (
+                        <p className="vertical-highlight">
+                          {vertical.highlight}
+                        </p>
+                      )}
+                      <ul className="vertical-points">
+                        {vertical.points.map(point => (
+                          <li key={point.title}>
+                            <span className="vertical-point-title">
+                              {point.link ? (
+                                <Link to={point.link}>{point.title}</Link>
+                              ) : (
+                                point.title
+                              )}
+                            </span>{" "}
+                            {point.text}
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ))}
+                </div>
+              )}
               <SocialMedia />
               <div className="button-greeting-div">
-                <Button text="Contact me" href="mailto:stefonalfaro@gmail.com" />
+                <Button
+                  text="Contact me"
+                  href="mailto:stefonalfaro@gmail.com"
+                />
                 {greeting.resumeLink && (
                   <Button
                     text="My Resume"
@@ -48,7 +93,10 @@ export default function Greeting() {
                     href={greeting.resumeLink}
                   />
                 )}
-                <Button text="UpWork" href="https://www.upwork.com/freelancers/stefonalfaro" />
+                <Button
+                  text="UpWork"
+                  href="https://www.upwork.com/freelancers/stefonalfaro"
+                />
               </div>
             </div>
           </div>

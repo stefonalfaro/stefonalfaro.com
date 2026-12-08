@@ -21,10 +21,6 @@
   color: $subTitle !important;
 }
 
-.greeting-main {
-  display: flex;
-}
-
 .greeting-main > * {
   flex: 1;
   margin-bottom: 30px;
@@ -43,12 +39,111 @@
   font-size: 55px;
   line-height: 1.1;
   color: $textColor !important;
-  font-weight:bold;
+  font-weight: bold;
 }
 
 .greeting-text-p {
   font-size: 30px;
   line-height: 40px;
+}
+
+/* Industry verticals: one card per industry, side by side on desktop */
+.greeting-verticals {
+  display: flex;
+  align-items: stretch;
+  gap: 28px;
+  margin: 36px 0 10px 0;
+}
+
+.vertical-card {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 28px 32px;
+  border-radius: 10px;
+  border: 1px solid $lightBorder1;
+  background-color: $lightBackground1;
+  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
+  text-align: left;
+}
+.vertical-card.dark-mode {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+
+.vertical-title {
+  margin: 0 0 6px 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+  color: $buttonColor;
+}
+.vertical-card.dark-mode .vertical-title {
+  color: #8b6bb7;
+}
+
+.vertical-tagline {
+  margin: 0 0 16px 0;
+  font-size: 20px;
+  line-height: 1.4;
+  color: $cardSubtitle;
+}
+.vertical-card.dark-mode .vertical-tagline {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.vertical-highlight {
+  margin: 0 0 20px 0;
+  padding-left: 14px;
+  border-left: 4px solid $buttonColor;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: $titleColor;
+}
+.vertical-card.dark-mode .vertical-highlight {
+  border-left-color: #8b6bb7;
+  color: $textColorDark;
+}
+
+.vertical-points {
+  margin: 0;
+  padding-left: 22px;
+  font-size: 19px;
+  line-height: 1.5;
+  color: $cardSubtitle;
+}
+.vertical-card.dark-mode .vertical-points {
+  color: rgba(255, 255, 255, 0.85);
+}
+.vertical-points li {
+  margin-bottom: 12px;
+}
+.vertical-points li:last-child {
+  margin-bottom: 0;
+}
+
+.vertical-point-title {
+  font-weight: 700;
+  color: $titleColor;
+}
+.vertical-card.dark-mode .vertical-point-title {
+  color: $textColorDark;
+}
+.vertical-point-title a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: $buttonColor;
+  text-underline-offset: 3px;
+}
+.vertical-point-title a:hover {
+  color: $buttonHover;
+}
+.vertical-card.dark-mode .vertical-point-title a {
+  text-decoration-color: #8b6bb7;
+}
+.vertical-card.dark-mode .vertical-point-title a:hover {
+  color: #b39ddb;
 }
 
 .greeting-image-div > img {
@@ -95,10 +190,23 @@
   }
   .greeting-text-second {
     font-size: 42px;
-    font-weight:bold;
+    font-weight: bold;
   }
   .greeting-text-p {
     font-size: 20px;
+  }
+  .vertical-card {
+    padding: 24px 26px;
+  }
+  .vertical-title {
+    font-size: 26px;
+  }
+  .vertical-tagline,
+  .vertical-highlight {
+    font-size: 17px;
+  }
+  .vertical-points {
+    font-size: 16px;
   }
 }
 @media (max-width: 768px) {
@@ -118,13 +226,32 @@
   .greeting-text-second {
     font-size: 24px;
     text-align: center;
-    font-weight:bold;
+    font-weight: bold;
   }
   .greeting-main {
     display: block;
   }
   .greeting-image-div {
     height: 256px;
+  }
+  .greeting-verticals {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 28px;
+  }
+  .vertical-card {
+    padding: 20px 18px;
+  }
+  .vertical-title {
+    font-size: 22px;
+  }
+  .vertical-tagline,
+  .vertical-highlight {
+    font-size: 16px;
+  }
+  .vertical-points {
+    font-size: 15px;
+    padding-left: 18px;
   }
 }
 
